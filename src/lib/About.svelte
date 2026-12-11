@@ -1,10 +1,10 @@
 <script>
-    import logo from "$lib/assets/brainflick_logo_text_white.svg";
+    import teamportrait from "$lib/assets/TeamPortrait.png";
     import SocialLinks from "./atoms/SocialLinks.svelte";
 </script>
 
 <div class="container">
-    <img class="logo" src={logo} alt="Brainflick" />
+    <img class="logo" src={teamportrait} alt="Brainflick" />
     <h1>Hey there!</h1>
     <p>
         We are Brainflick, an indie game studio based in Zurich, Switzerland, founded by Robin Welmers and Manuel Ineichen in 2025. Together, we create small games that make you think!
